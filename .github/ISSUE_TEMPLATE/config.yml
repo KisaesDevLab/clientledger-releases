@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Anything involving client data, or a security problem
+    url: mailto:support@kisaes.com
+    about: Email support@kisaes.com instead of opening a public issue.

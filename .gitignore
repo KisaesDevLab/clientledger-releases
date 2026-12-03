@@ -1,0 +1,12 @@
+# Only the files below may be tracked here (no source, no builds, no data).
+*
+!.gitignore
+!README.md
+!LICENSE.md
+!CHANGELOG.md
+!SECURITY.md
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/bug_report.yml
+!.github/ISSUE_TEMPLATE/feature_request.yml
+!.github/ISSUE_TEMPLATE/config.yml

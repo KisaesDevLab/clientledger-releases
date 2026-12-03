@@ -1,0 +1,34 @@
+name: Report a problem
+description: Something in ClientLedger does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach or paste client data, tax documents, company files, backups, license keys, or screenshots showing them.** This page is public. For anything involving client data, email support@kisaes.com.
+  - type: input
+    id: version
+    attributes:
+      label: ClientLedger version
+      description: Help > About shows it, for example 0.1.0-beta.1 (build 1a2b3c4d5e6f).
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: For example Windows 11 24H2.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, what you expected, and what happened instead. Made-up names and amounts only.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Error details
+      description: If ClientLedger showed an error, click "Copy details" and paste here. It contains no amounts, names or memo text.

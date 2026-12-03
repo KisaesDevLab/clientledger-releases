@@ -1,0 +1,25 @@
+name: Suggest an improvement
+description: An idea that would make ClientLedger better for your business.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach or paste client data, tax documents, company files, backups, license keys, or screenshots showing them.** This page is public.
+  - type: input
+    id: version
+    attributes:
+      label: ClientLedger version
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like ClientLedger to do?
+      description: The task you are trying to get done, and how it works today.
+    validations:
+      required: true
