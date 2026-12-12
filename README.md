@@ -5,6 +5,8 @@ your own computer, works without an internet connection, and sends nothing
 anywhere. Keeping the books of a business you own, control, or work for is
 free.
 
+Website and user guide: https://www.clientledger.net
+
 ## Download
 
 - **All versions, including betas:** https://github.com/KisaesDevLab/clientledger-releases/releases
