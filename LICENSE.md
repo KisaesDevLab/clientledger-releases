@@ -2,7 +2,7 @@
 
 **Licensor:** Kisaes LLC, Monett, Missouri, USA ("Kisaes")
 **Software:** the ClientLedger, ClientLedger Trial Balance, and Vibe MyBooks applications, and any other software Kisaes distributes under these terms, including source code, binaries, documentation, and any updates Kisaes provides under these terms.
-**Version:** 1.0, effective 2026-11-06
+**Version:** 1.0, effective 2026-11-06; revised 2026-12-10 (Section 6.2, Pro seats)
 
 > Plain-language summary (not part of the license): You may use and modify this software for free to keep the books of entities you own, control, or work for. If you are paid to work on someone else's books, you need a Pro License Key. If you want to distribute the software or a modified version, you need a Developer License Key. Pro and Developer keys are perpetual for the major version you bought (for example, every 1.x release); moving to the next major version requires an upgrade key. The accounting engine inside is licensed separately and may only be run as Kisaes ships it.
 
@@ -48,7 +48,7 @@ Use of the Software for any purpose that is not Own-Entity Use, Professional Use
 
 ### 6.2 Scope of a Pro License Key
 
-A Pro License Key is issued to one Company. It covers every individual working for that Company (employees and contractors), on any number of computers, for any number of client entities. It is perpetual for the Major Version it names, as Section 9A provides. A Pro License Key does not permit Distribution.
+A Pro License Key is issued to one Company for a stated number of seats. For ClientLedger and ClientLedger Trial Balance, a seat is one install: one computer on which the Software is installed, and the Company needs one seat for each computer it uses the Software on for Professional Use. For other Software, the seat is the unit Kisaes states when it sells the key. Within its seats, the key covers every individual working for that Company (employees and contractors), for any number of client entities. It is perpetual for the Major Version it names, as Section 9A provides. A Pro License Key does not permit Distribution.
 
 ### 6.3 Examples
 
