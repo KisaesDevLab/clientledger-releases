@@ -2,6 +2,22 @@
 
 What changed in each ClientLedger version, newest first.
 
+## 0.1.0-beta.3
+
+Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+
+- **Simple Mode.** For owners who only track money in and money out. Turn it on in Company Information (or answer "money in and out only?" in New Company) and invoices, bills, journal entries and the other accrual forms are hidden from menus, keys and the Home page. Anything you already saved still opens. An administrator can show all commands for one session.
+- **Industry charts of accounts.** New Company now walks you through choosing one of 32 industry charts, with a description of every account and a review step before anything is made. Farms choose crops and livestock, and livestock brings the feed accounts. The Chart of Accounts can add accounts from an industry list and can merge two accounts into one, with a backup first.
+- **Bank Feed line fields.** Type a payee, memo, tag, check number and date right on each bank line. The amount always comes from the bank. Picking a payee suggests the account it used before, a new payee can be added on the spot, and payee names can be cleaned up from the bank's text. An Account column shows which bank or card account each line belongs to.
+- **Spreadsheet import of checks, deposits and transfers.** Bring in checks, card charges, withdrawals, deposits and transfers from a spreadsheet. Likely duplicates and new payee names are shown before anything is saved, a negative amount turns a check into a deposit (and the other way round), and the whole import can be undone.
+- **Consistent lists.** Every list, from the Chart of Accounts to the print queues, now looks and works the same: sort by any column, Ctrl+F to find, a count at the bottom, and Copy, Export to CSV or Excel, and Print. Column widths and order are remembered.
+- **Easier to read.** Text, borders and disabled buttons meet accessibility contrast in light and dark themes, no text is smaller than 12 pixels, and colour is never the only way something is shown.
+- **Quick Add in the Register.** Type a new payee in the register and ClientLedger offers to add it as a vendor or customer without losing the rest of the entry.
+- **Account number in its own column.** Reports exported to Excel or CSV can put the account number and account name in separate columns, ready for a pivot table.
+- **Tags on lines only.** Tags are now chosen on each line of a form, not once at the top, so every amount carries exactly one tag and reports by tag add up. Invoices, sales receipts and credit memos have a Tags column, and your default tag fills new lines. An older entry with a tag at the top moves it onto its lines when you open it and tells you before you save.
+- **Smoother keyboard entry.** Date fields select their date when you tab into them, so typing replaces it. A held or repeated Enter no longer saves a form twice. Enter Bills keeps the dates you type, and General Ledger subtotals name their account.
+- **Fixes.** An empty register now offers its entry row, the desktop shortcut has the ClientLedger icon, standard reports can't be renamed by mistake, and many smaller fixes to the Bank Feed, lists, pickers and reports.
+
 ## 0.1.0-beta.2
 
 Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).

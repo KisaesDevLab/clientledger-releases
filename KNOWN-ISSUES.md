@@ -1,4 +1,4 @@
-# Known issues in 0.1.0-beta.2
+# Known issues in 0.1.0-beta.3
 
 Things we know about and have not fixed yet. Tell us on the issues page if you find others.
 
@@ -25,6 +25,14 @@ Things we know about and have not fixed yet. Tell us on the issues page if you f
 - The AI Activity list shows a general reason when a project is refused.
 - The AI bookkeeper has no tools for custom fields or form designs.
 - MyBooks Online has no screens yet for projects, custom fields, form designs or group items. If you use them, tell your accountant, because they may not see them after importing your transfer file.
+
+## Tags, Bank Feed and spreadsheet import
+
+- Saving an older invoice or credit memo that had a tag at the top removes the tag from its Accounts Receivable and sales tax lines. The income lines keep theirs, so income by tag is unchanged; a balance sheet by tag can change for such an entry.
+- Transaction Detail by Account does not yet split amounts by tag.
+- In the practice company, checks and card charges don't keep line tags, so its tag reports leave them out. Your own company is not affected.
+- A card refund in a spreadsheet (a negative card charge) can't be imported yet.
+- When a Bank Feed line points at an account that was merged away, the message does not name the account it was merged into.
 
 ## Report packs
 
