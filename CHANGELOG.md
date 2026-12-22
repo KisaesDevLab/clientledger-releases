@@ -2,6 +2,16 @@
 
 What changed in each ClientLedger version, newest first.
 
+## 0.1.0-beta.4
+
+Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+
+- **Install for all users.** Setup now asks whether to install just for you (the default, no administrator needed) or for everyone on this computer. An all-users install goes into Program Files, puts shortcuts on every account, and each Windows user still keeps their own companies. Updates keep the choice you made the first time.
+- **Industry charts after a slow start.** New Company could say this version "can't offer industry charts" when ClientLedger was slow to start. It now checks again, shows "Checking…" and offers Try again instead.
+- **Receive Payment totals.** The totals no longer stay on "Updating…" before you choose a customer. They show a dash until there is something to add up, or "Can't calculate" if the figures can't be worked out.
+- **Practice company.** The Project Profitability report lists each project on its own row, and the backup history no longer shows a made-up failed backup.
+- **Fixes.** The two password boxes in New Company line up, and the invoice Tags column is visible on a 1280-pixel-wide screen.
+
 ## 0.1.0-beta.3
 
 Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).

@@ -1,6 +1,11 @@
-# Known issues in 0.1.0-beta.3
+# Known issues in 0.1.0-beta.4
 
 Things we know about and have not fixed yet. Tell us on the issues page if you find others.
+
+## Installing
+
+- An install for all users has been tested less than one just for you. If it gives you trouble, uninstall it (your companies are kept) and install just for you.
+- Each Windows account can have only one copy. To switch between "just for me" and "all users", uninstall first; your companies are kept.
 
 ## Speed and resources
 
