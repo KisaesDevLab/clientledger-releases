@@ -2,6 +2,12 @@
 
 What changed in each ClientLedger version, newest first.
 
+## 0.1.0-beta.5
+
+Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+
+- **Switching from QuickBooks Desktop.** On the Open Company screen, "Switch from QuickBooks Desktop" opened the bank file import by mistake. It now starts a new company and, once the company is made, opens the QuickBooks Desktop import in it. The last New Company page says the import is open and leaves out opening balances, which the import brings in.
+
 ## 0.1.0-beta.4
 
 Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
