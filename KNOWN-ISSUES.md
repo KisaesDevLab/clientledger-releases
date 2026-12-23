@@ -1,4 +1,4 @@
-# Known issues in 0.1.0-beta.5
+# Known issues in 0.1.0-beta.6
 
 Things we know about and have not fixed yet. Tell us on the issues page if you find others.
 

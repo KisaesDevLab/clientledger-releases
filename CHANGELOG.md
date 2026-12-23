@@ -2,6 +2,16 @@
 
 What changed in each ClientLedger version, newest first.
 
+## 0.1.0-beta.6
+
+Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+
+- **Pay Bills asks first.** Choosing Pay (or Save & Close) now shows how many bills, the total, the account and the date, and pays only when you choose **Pay**. **Go back** pays nothing. If anything changes before you confirm, it asks again with the new figures.
+- **Ctrl+D has one meaning.** Ctrl+D deletes the transaction in a form and copies down in a list. Make Deposit no longer has a shortcut; open it from the Banking menu or the Home page.
+- **Help menu links.** **Help > GitHub Issues** shows the problems already reported, and **Help > GitHub Discussions** is the place for questions and ideas. Both open in your web browser only when you choose them.
+- **Clearer wording.** The recovery key screen says the key can't be shown again and how an Admin makes a new one, Preferences points to the backup schedule under the File menu, and the status bar says "View-only" for read-only users. Users and Permissions lists what the Transactions permission covers.
+- **Bookkeeping engine update.** Tighter permission checks, and fixes to banking, bills, checks and sales found while writing the staff training manual.
+
 ## 0.1.0-beta.5
 
 Known problems in this beta are listed in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
